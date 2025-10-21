@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 macOS Homebrew Tools You'll Regret Not Knowing Sooner</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>7 macOS Homebrew Tools You'll Regret Not Knowing Sooner</h1>
+            <p>Discover powerful command-line tools that can enhance your macOS experience</p>
+        </div>
+    </header>
+
+    <nav id="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="#intro">Introduction</a></li>
+                <li><a href="#invoice">Invoice</a></li>
+                <li><a href="#tgpt">Tgpt</a></li>
+                <li><a href="#rdfind">Rdfind</a></li>
+                <li><a href="#icloudpd">Icloudpd</a></li>
+                <li><a href="#asciitex">Asciitex</a></li>
+                <li><a href="#gamdl">Gamdl</a></li>
+                <li><a href="#codevis">Codevis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section id="intro">
+            <h2>Introduction</h2>
+            <p>Why do I always find great things late? 😩</p>
+            <p>This article introduces 7 powerful Homebrew tools that can significantly improve your macOS command-line experience. These tools solve common problems and enhance productivity in unexpected ways. Each tool is explained with simple examples so anyone can understand and start using them.</p>
+        </section>
+
+        <section id="invoice">
+            <h2>1. Invoice - Command Line Invoice Generator</h2>
+            <p>Quickly create professional invoices from your terminal without opening any applications. Perfect for freelancers who need to send invoices quickly.</p>
+            <div class="tool-details">
+                <h3>What it does:</h3>
+                <p>Creates PDF invoices from the command line, saving you time and effort compared to using applications like Pages or Word.</p>
+                
+                <h3>Installation:</h3>
+                <code>brew install invoice</code>
+                
+                <h3>Simple Usage:</h3>
+                <pre><code>invoice generate --from 'Your Business Name' \
+  --logo logo.png \
+  --to 'Client Name' \
+  --date 'June 10, 2025' \
+  --tax 0.18 \
+  --discount 0.2 \
+  --item 'Service Provided' \
+  --quantity 5 \
+  --rate 250 \
+  --note 'Thank you for your business.'</code></pre>
+                
+                <h3>Why it's useful:</h3>
+                <ul>
+                    <li>Generates PDF invoices immediately in your current folder</li>
+                    <li>Save time with environment variables for repeated information</li>
+                    <li>Customize with your business logo and personalized notes</li>
+                </ul>
+                
+                <h3>Real-world example:</h3>
+                <p>If you're a freelancer who just completed 5 articles at $250 each for a client, this tool generates a professional invoice in seconds instead of spending time formatting a document.</p>
+            </div>
+        </section>
+
+        <section id="tgpt">
+            <h2>2. Tgpt - Terminal GPT</h2>
+            <p>Chat with AI directly from your terminal without needing an API key for basic usage. A free, powerful AI assistant in your command line.</p>
+            <div class="tool-details">
+                <h3>What it does:</h3>
+                <p>Brings AI assistance directly to your terminal so you can get help with commands, code, or general questions without leaving your workflow.</p>
+                
+                <h3>Installation:</h3>
+                <code>brew install tgpt</code>
+                
+                <h3>Simple Usage:</h3>
+                <pre><code>tgpt "What is internet?"
+tgpt --provider duckduckgo "What is 1+1"
+tgpt --provider openai --key "sk-xxxx" --model "gpt-3.5-turbo" "What is 1+1"</code></pre>
+                
+                <h3>Why it's useful:</h3>
+                <ul>
+                    <li>Works without an API key (uses free Phind AI for basic queries)</li>
+                    <li>Can suggest and run shell commands based on your description</li>
+                    <li>Can generate images directly in the terminal</li>
+                    <li>Works with premium AI services when you provide your API key</li>
+                </ul>
+                
+                <h3>Real-world example:</h3>
+                <p>Instead of switching between your terminal and a web browser to ask AI questions, you can simply type your question in the same window where you're working, maintaining your focus and workflow.</p>
+            </div>
+        </section>
+
+        <section id="rdfind">
+            <h2>3. Rdfind - Find Duplicate Files</h2>
+            <p>Identify and remove duplicate files across directories based on actual content, not just names. Helps free up storage space on your Mac.</p>
+            <div class="tool-details">
+                <h3>What it does:</h3>
+                <p>Scans directories to find files with identical content (not just similar names) so you can remove unnecessary copies that are wasting disk space.</p>
+                
+                <h3>Installation:</h3>
+                <code>brew install rdfind</code>
+                
+                <h3>Simple Usage:</h3>
+                <pre><code>rdfind ~/Downloads
+rdfind -deleteduplicates true ~/Downloads</code></pre>
+                
+                <h3>Why it's useful:</h3>
+                <ul>
+                    <li>Finds duplicates by content, not just filenames (so files with different names but same content are detected)</li>
+                    <li>Can automatically delete duplicates to save space</li>
+                    <li>Works recursively through entire directory structures</li>
+                </ul>
+                
+                <h3>Real-world example:</h3>
+                <p>If your Downloads folder is getting full and your Mac is running slow, this tool can find and remove duplicate files you never noticed, freeing up gigs of storage space.</p>
+            </div>
+        </section>
+
+        <section id="icloudpd">
+            <h2>4. Icloudpd - iCloud Photos Downloader</h2>
+            <p>Download your iCloud photos to your local machine with proper folder organization. A solution for Apple's limited download options.</p>
+            <div class="tool-details">
+                <h3>What it does:</h3>
+                <p>Downloads photos from iCloud to your computer with a proper folder structure (Year/Month/Day), avoiding Apple's download limitations.</p>
+                
+                <h3>Installation:</h3>
+                <code>brew install icloudpd</code>
+                
+                <h3>Simple Usage:</h3>
+                <pre><code>icloudpd --username youremail@apple.com --auth-only
+icloudpd --username youremail@apple.com --directory ~/iCloudBackup</code></pre>
+                
+                <h3>Why it's useful:</h3>
+                <ul>
+                    <li>Downloads photos in organized YYYY/MM/DD folder structure</li>
+                    <li>Can backup specific albums if needed</li>
+                    <li>Supports auto-delete sync (matches deletions from iCloud)</li>
+                    <li>Can backup recent items only to save time</li>
+                </ul>
+                
+                <h3>Real-world example:</h3>
+                <p>Instead of manually downloading photos from iCloud.com (limited to 1,000 at a time) or getting low-quality versions, this tool downloads all your photos in an organized structure to your computer.</p>
+            </div>
+        </section>
+
+        <section id="asciitex">
+            <h2>5. Asciitex - ASCII LaTeX Converter</h2>
+            <p>Render LaTeX math expressions in ASCII format for text-based documents. Perfect for students and academics.</p>
+            <div class="tool-details">
+                <h3>What it does:</h3>
+                <p>Converts complex mathematical formulas into ASCII text that can be displayed in plain text documents, without requiring special math software.</p>
+                
+                <h3>Installation:</h3>
+                <code>brew install asciitex</code>
+                
+                <h3>Simple Usage:</h3>
+                <pre><code>asciitex '\frac{1}{2}'
+asciitex '\sum_{i=1}^{n} i^2'
+asciitex '\int_0^{\infty} e^{-x^2} dx'</code></pre>
+                
+                <h3>Why it's useful:</h3>
+                <ul>
+                    <li>Converts complex LaTeX formulas to simple ASCII representations</li>
+                    <li>Perfect for academic writing, notes, and documentation</li>
+                    <li>Keeps documents lightweight without requiring image files</li>
+                </ul>
+                
+                <h3>Real-world example:</h3>
+                <p>If you're writing technical documentation or academic notes in plain text, you can include mathematical formulas without needing to create and embed image files.</p>
+            </div>
+        </section>
+
+        <section id="gamdl">
+            <h2>6. Gamdl - Apple Music Downloader</h2>
+            <p>Download Apple Music tracks for offline listening without subscription requirements. Great for creating offline music libraries.</p>
+            <div class="tool-details">
+                <h3>What it does:</h3>
+                <p>Downloads high-quality Apple Music tracks to your computer so you can listen without an active subscription. Perfect for offline listening or sharing with non-subscribers.</p>
+                
+                <h3>Installation:</h3>
+                <code>brew install gamdl</code>
+                
+                <h3>Simple Usage:</h3>
+                <pre><code>gamdl "https://music.apple.com/us/album/song-link"
+gamdl --no-synced-lyrics "https://music.apple.com/us/album/song-link"</code></pre>
+                
+                <h3>Why it's useful:</h3>
+                <ul>
+                    <li>Downloads songs, albums, and playlists as local files</li>
+                    <li>Includes lyrics by default for karaoke-style playback</li>
+                    <li>Supports multiple lyrics formats (LRC, SRT, TTML)</li>
+                    <li>Once downloaded, no subscription required to play files</li>
+                </ul>
+                
+                <h3>Real-world example:</h3>
+                <p>For family members who don't want to subscribe to Apple Music but want to enjoy high-quality music, you can download songs and transfer them to their devices.</p>
+            </div>
+        </section>
+
+        <section id="codevis">
+            <h2>7. Codevis - Code Visualization</h2>
+            <p>Generate syntax-highlighted images of your source code for documentation or sharing. Creates visual representations of your code.</p>
+            <div class="tool-details">
+                <h3>What it does:</h3>
+                <p>Converts your source code files into a single image with syntax highlighting, useful for documentation, presentations, or sharing code visually.</p>
+                
+                <h3>Installation:</h3>
+                <code>brew install codevis</code>
+                
+                <h3>Simple Usage:</h3>
+                <pre><code>codevis -i ./sourcecode
+codevis -i ./sourcecode -o ./output.png --readable</code></pre>
+                
+                <h3>Why it's useful:</h3>
+                <ul>
+                    <li>Creates syntax-highlighted code images for documentation</li>
+                    <li>Supports both compact overview and readable modes</li>
+                    <li>Can include line numbers and filenames in the image</li>
+                    <li>Various background options for visual appeal</li>
+                </ul>
+                
+                <h3>Real-world example:</h3>
+                <p>When writing technical blog posts or documentation, you can create visually appealing images of your code that are easier to read than plain text code blocks.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Based on the article: "7 macOS Homebrew Tools You'll Regret Not Knowing Sooner"</p>
+            <p>© 2025 - Homebrew Tools Collection</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
